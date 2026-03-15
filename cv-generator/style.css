@@ -1,0 +1,27 @@
+body{
+background:#f5f7fb;
+font-family:Arial;
+}
+
+.card{
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.thumb{
+width:70px;
+cursor:pointer;
+border:2px solid transparent;
+}
+
+.thumb:hover{
+border:2px solid blue;
+}
+
+.section{
+margin-top:20px;
+}
+
+#cv-img{
+border-radius:50%;
+}
